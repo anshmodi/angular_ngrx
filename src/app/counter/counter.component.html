@@ -1,0 +1,10 @@
+<div class="app-counter-container">
+    <div class="app-counter">
+        <app-counter-value
+        [count]="count"></app-counter-value>
+        <app-counter-button
+        (incrementClicked)="increment()"
+        (decrementClicked)="decrement()"
+        (resetClicked)="reset()"></app-counter-button>
+    </div>
+</div>
