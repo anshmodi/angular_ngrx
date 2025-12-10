@@ -9,6 +9,10 @@ import { HeaderComponent } from './header/header.component';
 import { CounterComponent } from './counter/counter.component';
 import { CounterValueComponent } from './counter/counter-value/counter-value.component';
 import { CounterButtonComponent } from './counter/counter-button/counter-button.component';
+import { StoreModule } from '@ngrx/store';
+import { counterReducer } from './counter/states/counter.reducer';
+import { CustomInputComponent } from './counter/custom-input/custom-input.component';
+import { FormsModule } from '@angular/forms';
 
 @NgModule({
   declarations: [
@@ -18,11 +22,14 @@ import { CounterButtonComponent } from './counter/counter-button/counter-button.
     HeaderComponent,
     CounterComponent,
     CounterValueComponent,
-    CounterButtonComponent
+    CounterButtonComponent,
+    CustomInputComponent
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    FormsModule,
+    AppRoutingModule,
+    StoreModule.forRoot({counter: counterReducer})
   ],
   providers: [],
   bootstrap: [AppComponent]

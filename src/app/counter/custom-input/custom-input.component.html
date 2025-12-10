@@ -1,0 +1,12 @@
+<div class="app-custom-value">
+    <div class="toggle-btn-container">
+        <button class="toggle-btn" (click)="toggleInputBox()">{{ showInputBox ? '-' : '+' }}</button>
+    </div>
+
+    <div class="custom-input-container" [hidden]="!showInputBox">
+        <input type="text" [(ngModel)]="customValue"/>
+        <button class="btn-increment-by" (click)="addCustomeValue()">
+            Increment By
+        </button>
+    </div>
+</div>
